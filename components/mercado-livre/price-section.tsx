@@ -62,15 +62,15 @@ export function PriceSection({ selectedVoltage, onVoltageSelect }: PriceSectionP
         </div>
 
         <div className="flex items-baseline gap-2 mt-1">
-          <span className="text-3xl font-light text-gray-900" aria-label="Preço atual: R$ 119,90">
-            R$ 119<sup className="text-lg align-top">90</sup>
+          <span className="text-3xl font-light text-gray-900" aria-label="Preço atual: R$ 109,90">
+            R$ 109<sup className="text-lg align-top">90</sup>
           </span>
-          <span className="text-sm font-semibold text-green-600">60% OFF</span>
+          <span className="text-sm font-semibold text-green-600">56% OFF</span>
         </div>
 
         <div className="mt-1">
           <span className="text-sm text-[#3483FA]">
-            6x R$ 19<sup className="text-xs">98</sup> sem juros
+            6x R$ 18<sup className="text-xs">32</sup> sem juros
           </span>
         </div>
 

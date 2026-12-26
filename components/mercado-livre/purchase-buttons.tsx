@@ -27,7 +27,7 @@ export function PurchaseButtons() {
       <div className="space-y-3">
         <button
           onClick={handleBuyNow}
-          aria-label="Comprar agora - Ventilador de Coluna Mondial por R$ 282,56"
+          aria-label="Comprar agora - Ventilador de Coluna Mondial por R$ 109,90"
           className="w-full py-4 bg-[#3483FA] hover:bg-[#2968c8] text-white font-semibold rounded-lg transition-colors text-base"
         >
           Comprar agora

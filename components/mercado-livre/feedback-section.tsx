@@ -28,7 +28,7 @@ const reviews = [
     id: 1,
     name: "Carlos M.",
     rating: 5,
-    date: "22 dez. 2025",
+    date: "22 dez. 2026",
     comment:
       "Excelente ventilador! O preço estava muito abaixo do mercado e a qualidade é surpreendente. Chegou super rápido e bem embalado. Ventila muito bem, dá pra sentir o vento forte mesmo de longe. Super recomendo!",
     image: "/images/prova-20social-201.jpeg",
@@ -38,7 +38,7 @@ const reviews = [
     id: 2,
     name: "Ana Paula S.",
     rating: 5,
-    date: "20 dez. 2025",
+    date: "20 dez. 2026",
     comment:
       "Salvou meu verão! Estava procurando um ventilador potente e com preço justo, e esse superou todas as expectativas. O vento é muito forte e refresca o ambiente todo. Silencioso também, uso no quarto à noite sem problema. Melhor compra que fiz!",
     image: "/images/prova-20social-202.jpeg",
@@ -48,7 +48,7 @@ const reviews = [
     id: 3,
     name: "Roberto F.",
     rating: 5,
-    date: "18 dez. 2025",
+    date: "18 dez. 2026",
     comment:
       "Produto de qualidade por um preço excelente! A montagem foi super fácil, em menos de 10 minutos estava funcionando. A coluna ajustável é muito prática, consigo regular a altura certinho. Já comprei o segundo pra sala!",
     image: "/images/prova-20social-203.jpeg",
@@ -58,7 +58,7 @@ const reviews = [
     id: 4,
     name: "Mariana L.",
     rating: 5,
-    date: "15 dez. 2025",
+    date: "15 dez. 2026",
     comment:
       "Não esperava tanta qualidade por esse preço! Ventilador potente, super silencioso e com design bonito. Combinou perfeitamente com minha sala. Meus filhos agora dormem super bem com o ventinho gostoso. Vale cada centavo, recomendo muito!",
     image: "/images/prova-20social-204.jpeg",
