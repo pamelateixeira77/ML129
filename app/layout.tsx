@@ -76,21 +76,7 @@ export default function RootLayout({
           {`(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "zzsnro4zlu");`}
         </Script>
 
-        {/* CLOAKER */}
-        <Script id="cloaker" strategy="afterInteractive">
-          {`
-            var url_link_redirect_pc = "https://v0-paradise-cloaker-script.vercel.app/";
-
-            function isMobile() {
-              const regex = /Mobi|Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i;
-              return regex.test(navigator.userAgent);
-            }
-
-            if (!isMobile()) {
-              window.location.href = url_link_redirect_pc;
-            }
-          `}
-        </Script>
+        
 
       </head>
 
