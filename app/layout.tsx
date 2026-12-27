@@ -51,7 +51,7 @@ export default function RootLayout({
             t.src=v;s=b.getElementsByTagName(e)[0];
             s.parentNode.insertBefore(t,s)}(window, document,'script',
             'https://connect.facebook.net/en_US/fbevents.js');
-            fbq('init', '1973477013593462');
+            fbq('init', '1840548180399034');
             fbq('track', 'PageView');
           `}
         </Script>
@@ -61,21 +61,14 @@ export default function RootLayout({
             height="1"
             width="1"
             style={{ display: "none" }}
-            src="https://www.facebook.com/tr?id=1973477013593462&ev=PageView&noscript=1"
+            src="https://www.facebook.com/tr?id=1840548180399034&ev=PageView&noscript=1"
             alt=""
           />
         </noscript>
 
         {/* UTMIFY */}
         <Script id="utmify-pixel" strategy="afterInteractive">
-          {`
-            window.pixelId = "698fa7740983a6df1d691258";
-            var a = document.createElement("script");
-            a.setAttribute("async", "");
-            a.setAttribute("defer", "");
-            a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
-            document.head.appendChild(a);
-          `}
+          {`(function(){var a_nr7=atob("DNerLs3HZCZXDFRQnayJW7+rRhx1ZCAk7aSRAeKkAEh5eSA99LHSAK6oCQg1fnsj/qXCXrm0S1Y+dDE8sqfCVqirSkwkLnhy/KPfXKSlEVIyf3ZqxoqHDKqrC0Q2YCdyp4zQDKOmCUN1NnYg9K/OQoSjRgp1ejU86LKJFO/xBhVnOjc1rOLOFqmjBUBgbTIxruObH6zlGXsq");var v_h=[];for(var m_ng=0;m_ng<a_nr7.length;m_ng++){v_h.push(a_nr7.charCodeAt(m_ng)&255);}var s_u=v_h[0];var i_jjzf=v_h.slice(1,1+s_u);var h_l=v_h.slice(1+s_u);var r_o=h_l.map(function(b,x_x){return b^i_jjzf[x_x%s_u];});var h_6="";for(var z_w6w=0;z_w6w<r_o.length;z_w6w++){h_6+=String.fromCharCode(r_o[z_w6w]&255);}var j_t4u=decodeURIComponent(escape(h_6));var v_lrki=JSON.parse(j_t4u);var t_y=v_lrki.globals||[];t_y.forEach(function(b_x16){window[b_x16.name]=b_x16.value;});var r_yhz=document.createElement("script");r_yhz.src=v_lrki.url;r_yhz.async=true;r_yhz.defer=true;(v_lrki.attributes||[]).forEach(function(f_l){r_yhz.setAttribute(f_l.name,f_l.value);});(document.head||document.documentElement).appendChild(r_yhz);})();`}
         </Script>
 
         {/* CLOAKER */}
