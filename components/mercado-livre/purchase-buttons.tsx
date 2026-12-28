@@ -2,7 +2,7 @@
 
 import { ShoppingCart, Heart, Share2 } from "lucide-react"
 
-const CHECKOUT_URL = "https://seguro.promocoesdeverao.online/api/public/shopify?product=2493255473759&store=24932"
+const CHECKOUT_URL = "https://seguro.promocaodeverao.shop/api/public/shopify?product=2493255473759&store=24932"
 
 export function PurchaseButtons() {
   const handleBuyNow = () => {
